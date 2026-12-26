@@ -1,0 +1,23 @@
+[package]
+name = "storybooxus-macros"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+documentation = "https://docs.rs/storybooxus-macros"
+authors.workspace = true
+description = "Single-source-of-truth `story_rsx!` procedural macro for storybooxus live rendering and headless RSX codegen."
+readme = "../../README.md"
+keywords = ["dioxus", "storybook", "macro", "rsx", "codegen"]
+categories = ["gui", "development-tools::testing", "web-programming"]
+
+[lib]
+proc-macro = true
+
+[dependencies]
+prettyplease = "0.2"
+proc-macro-crate = "3"
+proc-macro2 = "1"
+quote = "1"
+syn = { version = "2", features = ["full"] }
